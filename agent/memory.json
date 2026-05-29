@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-05-29T19:55:21",
+    "user": "Какая погода в Барнауле?",
+    "assistant": "В Барнауле сейчас температура 18.0°C, ветер 18.6 км/ч, облачно.",
+    "summary": "В Барнауле сейчас температура 18.0°C, ветер 18.6 км/ч, облачно."
+  },
+  {
+    "timestamp": "2026-05-29T19:55:45",
+    "user": "Сколько стоит биткойн в долларах США",
+    "assistant": "1 биткойн стоит 73246 долларов США.",
+    "summary": "1 биткойн стоит 73246 долларов США."
+  },
+  {
+    "timestamp": "2026-05-29T19:56:41",
+    "user": "Найди последние новости про Python",
+    "assistant": "Agent stopped due to iteration limit or time limit.",
+    "summary": "Agent stopped due to iteration limit or time limit."
+  },
+  {
+    "timestamp": "2026-05-29T19:57:37",
+    "user": "создай куар код для сайта https://myagkm.ru/",
+    "assistant": "QR code created and saved as \"myagkm_qrcode.png\".",
+    "summary": "QR code created and saved as \"myagkm_qrcode.png\"."
+  }
+]
